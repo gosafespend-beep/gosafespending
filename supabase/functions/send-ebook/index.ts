@@ -116,7 +116,7 @@ const handler = async (req: Request): Promise<Response> => {
     });
 
     await resend.emails.send({
-      from: "Safe Spend <info@gosafespend.com>",
+      from: "SafeSpend <info@gosafespend.com>",
       reply_to: "info@gosafespend.com",
       to: [address],
       subject: mail.subject,

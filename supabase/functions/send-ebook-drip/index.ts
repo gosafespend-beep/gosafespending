@@ -66,7 +66,7 @@ const handler = async (_req: Request): Promise<Response> => {
         unsubscribeUrl: unsubscribeUrl(lead.unsubscribe_token as string),
       });
       await resend.emails.send({
-        from: "Safe Spend <info@gosafespend.com>",
+        from: "SafeSpend <info@gosafespend.com>",
         reply_to: "info@gosafespend.com",
         to: [lead.email as string],
         subject: mail.subject,

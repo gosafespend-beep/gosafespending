@@ -62,7 +62,7 @@ const handler = async (req: Request): Promise<Response> => {
 
     // Send notification to the team
     await resend.emails.send({
-      from: "Safe Spend Contact <info@gosafespend.com>",
+      from: "SafeSpend Contact <info@gosafespend.com>",
       to: ["info@gosafespend.com"],
       reply_to: replyTo,
       text: `New contact form submission\n\nFrom: ${name.trim()}\nEmail: ${replyTo}\n\n${message.trim()}`,
@@ -126,7 +126,7 @@ const handler = async (req: Request): Promise<Response> => {
 
     // Send confirmation to the user
     await resend.emails.send({
-      from: "Safe Spend <info@gosafespend.com>",
+      from: "SafeSpend <info@gosafespend.com>",
       to: [replyTo],
       subject: "We received your message! 📬",
       html: `
@@ -173,14 +173,14 @@ const handler = async (req: Request): Promise<Response> => {
                   <tr>
                     <td style="padding-bottom: 30px;">
                       <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3f3f46;">
-                        In the meantime, feel free to explore what Safe Spend has to offer!
+                        In the meantime, feel free to explore what SafeSpend has to offer!
                       </p>
                     </td>
                   </tr>
                   <tr>
                     <td style="text-align: center; padding-bottom: 30px;">
                       <a href="https://gosafespend.com" style="display: inline-block; padding: 14px 28px; background-color: #16a34a; color: #ffffff; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px;">
-                        Visit Safe Spend
+                        Visit SafeSpend
                       </a>
                     </td>
                   </tr>
@@ -188,7 +188,7 @@ const handler = async (req: Request): Promise<Response> => {
                     <td style="border-top: 1px solid #e4e4e7; padding-top: 20px;">
                       <p style="margin: 0; font-size: 14px; color: #71717a; text-align: center;">
                         Best regards,<br>
-                        <strong style="color: #3f3f46;">The Safe Spend Team</strong>
+                        <strong style="color: #3f3f46;">The SafeSpend Team</strong>
                       </p>
                     </td>
                   </tr>
@@ -198,7 +198,7 @@ const handler = async (req: Request): Promise<Response> => {
             <tr>
               <td style="text-align: center; padding: 20px;">
                 <p style="margin: 0; font-size: 12px; color: #a1a1aa;">
-                  © ${new Date().getFullYear()} Safe Spend. Your finances, simplified.
+                  © ${new Date().getFullYear()} SafeSpend. Your finances, simplified.
                 </p>
               </td>
             </tr>
