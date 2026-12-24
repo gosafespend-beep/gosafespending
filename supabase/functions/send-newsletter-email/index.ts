@@ -63,10 +63,10 @@ const handler = async (req: Request): Promise<Response> => {
     }
 
     await resend.emails.send({
-      from: "Safe Spend <info@gosafespend.com>",
+      from: "SafeSpend <info@gosafespend.com>",
       reply_to: "info@gosafespend.com",
       to: [address],
-      subject: "You're in! Finance tips from Safe Spend 💡",
+      subject: "You're in! Finance tips from SafeSpend 💡",
       html: `
         <!DOCTYPE html>
         <html>
@@ -89,14 +89,14 @@ const handler = async (req: Request): Promise<Response> => {
                   <tr>
                     <td style="padding-bottom: 20px;">
                       <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3f3f46;">
-                        Thanks for subscribing to the Safe Spend newsletter. You'll receive practical finance tips, budgeting strategies, and product updates — no spam, just value.
+                        Thanks for subscribing to the SafeSpend newsletter. You'll receive practical finance tips, budgeting strategies, and product updates — no spam, just value.
                       </p>
                     </td>
                   </tr>
                   <tr>
                     <td style="text-align: center; padding: 20px 0;">
                       <a href="https://gosafespend.com" style="display: inline-block; padding: 12px 24px; background-color: #16a34a; color: #ffffff; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 15px;">
-                        Visit Safe Spend
+                        Visit SafeSpend
                       </a>
                     </td>
                   </tr>
@@ -114,7 +114,7 @@ const handler = async (req: Request): Promise<Response> => {
             <tr>
               <td style="text-align: center; padding: 20px;">
                 <p style="margin: 0; font-size: 12px; color: #a1a1aa;">
-                  © ${new Date().getFullYear()} Safe Spend. Your finances, simplified.
+                  © ${new Date().getFullYear()} SafeSpend. Your finances, simplified.
                 </p>
               </td>
             </tr>

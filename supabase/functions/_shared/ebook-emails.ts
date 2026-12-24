@@ -42,7 +42,7 @@ function wrap(inner: string, unsubscribeUrl: string): string {
   <tr><td style="background-color:#ffffff;border-radius:16px;padding:36px;box-shadow:0 4px 6px rgba(0,0,0,0.05);color:#3f3f46;font-size:16px;line-height:1.65;">
     ${inner}
     <div style="border-top:1px solid #e4e4e7;margin-top:28px;padding-top:18px;font-size:13px;color:#71717a;">
-      Safe Spend · <a href="${SITE}" style="color:${BRAND};text-decoration:none;">gosafespend.com</a><br>
+      SafeSpend · <a href="${SITE}" style="color:${BRAND};text-decoration:none;">gosafespend.com</a><br>
       You're getting this because you asked for the free guide.
       <a href="${unsubscribeUrl}" style="color:#71717a;">Unsubscribe</a> any time.
     </div>

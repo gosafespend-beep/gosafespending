@@ -9,12 +9,12 @@ function page(message: string, detail: string): Response {
     `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>${message} · Safe Spend</title></head>
+<title>${message} · SafeSpend</title></head>
 <body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#0d1117;color:#e6edf3;display:flex;align-items:center;justify-content:center;min-height:100vh;">
 <div style="max-width:420px;padding:32px;text-align:center;">
   <h1 style="font-size:22px;margin:0 0 12px;">${message}</h1>
   <p style="color:#8b949e;line-height:1.6;margin:0 0 24px;">${detail}</p>
-  <a href="https://gosafespend.com" style="color:#2dd4bf;text-decoration:none;font-weight:600;">Back to Safe Spend</a>
+  <a href="https://gosafespend.com" style="color:#2dd4bf;text-decoration:none;font-weight:600;">Back to SafeSpend</a>
 </div></body></html>`,
     { status: 200, headers: { "Content-Type": "text/html; charset=utf-8" } },
   );

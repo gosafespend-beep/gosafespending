@@ -6,6 +6,7 @@
  */
 
 // deno-lint-ignore no-explicit-any
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Db = any;
 
 export const EBOOK_BUCKET = "ebook";
@@ -18,7 +19,7 @@ export async function signedEbookUrl(db: Db): Promise<string | null> {
   const { data, error } = await db.storage
     .from(EBOOK_BUCKET)
     .createSignedUrl(EBOOK_OBJECT, TTL_SECONDS, {
-      download: "Thirty-Seconds-a-Day-Safe-Spend.pdf",
+      download: "Thirty-Seconds-a-Day-SafeSpend.pdf",
     });
 
   if (error) {
