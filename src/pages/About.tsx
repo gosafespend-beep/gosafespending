@@ -16,25 +16,25 @@ const values = [
   {
     icon: Target,
     title: "Goal-Oriented",
-    description: "We believe everyone deserves to reach their financial goals. Safe Spend makes tracking progress simple and motivating.",
+    description: "We believe everyone deserves to reach their financial goals. SafeSpend makes tracking progress simple and motivating.",
   },
   {
     icon: Users,
     title: "Community Driven",
-    description: "Our roadmap is shaped by the people who use Safe Spend every day. Your feedback directly influences what we build next.",
+    description: "Our roadmap is shaped by the people who use SafeSpend every day. Your feedback directly influences what we build next.",
   },
 ];
 
 const About = () => {
   return (
-    <LegalLayout title="About Safe Spend" lastUpdated="February 2026">
+    <LegalLayout title="About SafeSpend" lastUpdated="February 2026">
       <section className="mb-12">
         <h2 className="text-2xl font-semibold text-foreground mb-4">Our Mission</h2>
         <p className="text-muted-foreground text-base leading-relaxed mb-4">
-          Safe Spend was born from a simple idea: managing your money shouldn't require a finance degree. Too many people feel overwhelmed by budgeting apps that are either too complex or too basic. We set out to build something different — a personal finance companion that's powerful enough to handle real-world finances, yet simple enough to use every day.
+          SafeSpend was born from a simple idea: managing your money shouldn't require a finance degree. Too many people feel overwhelmed by budgeting apps that are either too complex or too basic. We set out to build something different — a personal finance companion that's powerful enough to handle real-world finances, yet simple enough to use every day.
         </p>
         <p className="text-muted-foreground text-base leading-relaxed">
-          Our mission is to help everyday people take control of their finances with confidence. Whether you're tracking your first budget, crushing debt, or saving for a dream, Safe Spend gives you the clarity and tools to make it happen.
+          Our mission is to help everyday people take control of their finances with confidence. Whether you're tracking your first budget, crushing debt, or saving for a dream, SafeSpend gives you the clarity and tools to make it happen.
         </p>
       </section>
 
@@ -56,10 +56,10 @@ const About = () => {
       <section className="mb-12">
         <h2 className="text-2xl font-semibold text-foreground mb-4">Our Story</h2>
         <p className="text-muted-foreground text-base leading-relaxed mb-4">
-          Founded in 2026, Safe Spend started as a side project by a small team who were frustrated with the existing personal finance tools on the market. We wanted something that respected our privacy, worked beautifully on any device, and actually helped us build better money habits.
+          Founded in 2026, SafeSpend started as a side project by a small team who were frustrated with the existing personal finance tools on the market. We wanted something that respected our privacy, worked beautifully on any device, and actually helped us build better money habits.
         </p>
         <p className="text-muted-foreground text-base leading-relaxed">
-          Today, Safe Spend is used by thousands of people across 50+ countries to track expenses, manage budgets, pay down debt, and grow their savings. And we're just getting started.
+          Today, SafeSpend is used by thousands of people across 50+ countries to track expenses, manage budgets, pay down debt, and grow their savings. And we're just getting started.
         </p>
       </section>
 

@@ -98,7 +98,7 @@ export const NewsletterSignup = () => {
           Stay in the loop
         </h2>
         <p className="text-muted-foreground mb-8 max-w-lg mx-auto">
-          Get practical finance tips, budgeting strategies, and Safe Spend
+          Get practical finance tips, budgeting strategies, and SafeSpend
           updates delivered to your inbox. No spam — just value.
         </p>
 
@@ -150,7 +150,7 @@ export const NewsletterSignup = () => {
                 htmlFor="newsletter-consent"
                 className="text-sm font-normal text-muted-foreground leading-snug"
               >
-                Yes, email me finance tips and Safe Spend updates. Unsubscribe
+                Yes, email me finance tips and SafeSpend updates. Unsubscribe
                 any time — we never share your address.
               </Label>
             </div>

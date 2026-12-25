@@ -7,14 +7,14 @@ const RefundPolicy = () => {
         <p>
           This Refund Policy forms part of the{" "}
           <a href="/terms-of-service" className="text-primary hover:underline">Terms of Service</a>{" "}
-          governing your use of Safe Spend. By subscribing, you acknowledge that you have read, understood, and agreed to this Refund Policy.
+          governing your use of SafeSpend. By subscribing, you acknowledge that you have read, understood, and agreed to this Refund Policy.
         </p>
       </section>
 
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">1. Free Trial and Informed Consent</h2>
         <p className="mb-4">
-          Safe Spend offers a <strong>7-day free trial</strong> so you can fully evaluate the platform before any payment is due. By starting a free trial, you agree that:
+          SafeSpend offers a <strong>7-day free trial</strong> so you can fully evaluate the platform before any payment is due. By starting a free trial, you agree that:
         </p>
         <ul className="list-disc pl-6 mb-4 space-y-2">
           <li>You are providing valid payment authorization.</li>
@@ -30,7 +30,7 @@ const RefundPolicy = () => {
 
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">2. Automatic Renewal and Recurring Billing</h2>
-        <p className="mb-4">By purchasing a subscription, you authorize Safe Spend to:</p>
+        <p className="mb-4">By purchasing a subscription, you authorize SafeSpend to:</p>
         <ul className="list-disc pl-6 mb-4 space-y-2">
           <li>Charge your payment method on a recurring basis (monthly or annually, as selected).</li>
           <li>Continue charging at the stated interval until you cancel.</li>
@@ -44,7 +44,7 @@ const RefundPolicy = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">3. No Refund Policy</h2>
         <p className="mb-4">
-          Because Safe Spend is a digital service with immediate access and a free trial period, <strong>all payments are final once processed</strong>. We do not provide refunds for:
+          Because SafeSpend is a digital service with immediate access and a free trial period, <strong>all payments are final once processed</strong>. We do not provide refunds for:
         </p>
         <ul className="list-disc pl-6 mb-4 space-y-2">
           <li>Subscription fees after trial conversion</li>

@@ -30,12 +30,12 @@ export const BudgetCalculatorSchema = () => {
         {
           "@type": "HowToStep",
           name: "Start tracking your spending",
-          text: "Use Safe Spend to track your actual spending against your budget.",
+          text: "Use SafeSpend to track your actual spending against your budget.",
         },
       ],
       tool: {
         "@type": "HowToTool",
-        name: "Safe Spend Budget Calculator",
+        name: "SafeSpend Budget Calculator",
       },
       totalTime: "PT1M",
       url: `${BASE_URL}/tools/budget-calculator`,

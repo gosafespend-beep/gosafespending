@@ -18,7 +18,7 @@ export const CompoundInterestSchema = () => {
         { "@type": "HowToStep", name: "Choose your expected return rate", text: "Set the annual interest or return rate." },
         { "@type": "HowToStep", name: "Review your growth projection", text: "See your future value, total contributions, and interest earned over time." },
       ],
-      tool: { "@type": "HowToTool", name: "Safe Spend Compound Interest Calculator" },
+      tool: { "@type": "HowToTool", name: "SafeSpend Compound Interest Calculator" },
       totalTime: "PT1M",
       url: `${BASE_URL}/tools/compound-interest-calculator`,
     };

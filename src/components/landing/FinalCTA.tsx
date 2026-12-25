@@ -54,7 +54,7 @@ export const FinalCTA = () => {
           className="text-muted-foreground hover:text-foreground"
         >
           <CtaLink location="final_cta">
-            Or use Safe Spend on the web
+            Or use SafeSpend on the web
             <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
           </CtaLink>
         </Button>

@@ -14,7 +14,7 @@ export const OrganizationSchema = () => {
     const schema = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      name: "Safe Spend",
+      name: "SafeSpend",
       url: BASE_URL,
       logo: `${BASE_URL}/favicon.png`,
       description: "Personal finance companion for tracking expenses, building budgets, and achieving savings goals.",

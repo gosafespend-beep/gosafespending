@@ -6,7 +6,7 @@ const TermsOfService = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Acceptance of Terms</h2>
         <p className="mb-4">
-          By accessing or using Safe Spend ("the Service"), you agree to be bound by these Terms of
+          By accessing or using SafeSpend ("the Service"), you agree to be bound by these Terms of
           Service ("Terms"). If you do not agree to these Terms, please do not use the Service.
         </p>
         <p>
@@ -17,7 +17,7 @@ const TermsOfService = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Description of Service</h2>
         <p className="mb-4">
-          Safe Spend is a personal finance management application that helps users:
+          SafeSpend is a personal finance management application that helps users:
         </p>
         <ul className="list-disc pl-6 space-y-2">
           <li>Track income and expenses</li>
@@ -43,7 +43,7 @@ const TermsOfService = () => {
 
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">User Responsibilities</h2>
-        <p className="mb-4">When using Safe Spend, you agree not to:</p>
+        <p className="mb-4">When using SafeSpend, you agree not to:</p>
         <ul className="list-disc pl-6 space-y-2">
           <li>Violate any applicable laws or regulations</li>
           <li>Impersonate any person or entity</li>
@@ -58,7 +58,7 @@ const TermsOfService = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Financial Information Disclaimer</h2>
         <p className="mb-4">
-          <strong>Safe Spend is not a financial advisor.</strong> The information, insights, and
+          <strong>SafeSpend is not a financial advisor.</strong> The information, insights, and
           recommendations provided by the Service are for informational purposes only and should not
           be considered financial, investment, tax, or legal advice.
         </p>
@@ -71,7 +71,7 @@ const TermsOfService = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Intellectual Property</h2>
         <p className="mb-4">
-          The Service and its original content, features, and functionality are owned by Safe Spend
+          The Service and its original content, features, and functionality are owned by SafeSpend
           and are protected by international copyright, trademark, and other intellectual property
           laws.
         </p>
@@ -99,7 +99,7 @@ const TermsOfService = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Limitation of Liability</h2>
         <p className="mb-4">
-          TO THE MAXIMUM EXTENT PERMITTED BY LAW, SAFE SPEND SHALL NOT BE LIABLE FOR ANY INDIRECT,
+          TO THE MAXIMUM EXTENT PERMITTED BY LAW, SAFESPEND SHALL NOT BE LIABLE FOR ANY INDIRECT,
           INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO:
         </p>
         <ul className="list-disc pl-6 space-y-2">
@@ -114,7 +114,7 @@ const TermsOfService = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Indemnification</h2>
         <p>
-          You agree to indemnify and hold harmless Safe Spend and its officers, directors, employees,
+          You agree to indemnify and hold harmless SafeSpend and its officers, directors, employees,
           and agents from any claims, damages, losses, liabilities, and expenses (including legal
           fees) arising from your use of the Service or violation of these Terms.
         </p>

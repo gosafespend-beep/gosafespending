@@ -34,8 +34,8 @@ export const HowToSchema = () => {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "HowTo",
-      "name": "How to Start Using Safe Spend for Personal Finance Tracking",
-      "description": "Get started with Safe Spend in 3 simple steps. No complicated setup, no confusing spreadsheets — just financial clarity.",
+      "name": "How to Start Using SafeSpend for Personal Finance Tracking",
+      "description": "Get started with SafeSpend in 3 simple steps. No complicated setup, no confusing spreadsheets — just financial clarity.",
       "totalTime": "PT5M",
       "estimatedCost": {
         "@type": "MonetaryAmount",

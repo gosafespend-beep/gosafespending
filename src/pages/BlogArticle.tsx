@@ -115,7 +115,7 @@ const BlogArticle = () => {
     );
   }
 
-  const seoTitle = post.meta_title || `${post.title} - Safe Spend Blog`;
+  const seoTitle = post.meta_title || `${post.title} - SafeSpend Blog`;
   const seoDescription = post.meta_description || post.excerpt || "";
 
   return (

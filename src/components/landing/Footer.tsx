@@ -65,8 +65,8 @@ export const Footer = () => {
           {/* Brand column */}
           <div className="col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <img src={logo} alt="Safe Spend logo" className="h-9 w-9" width={36} height={36} />
-              <span className="text-xl font-bold">Safe Spend</span>
+              <img src={logo} alt="SafeSpend logo" className="h-9 w-9" width={36} height={36} />
+              <span className="text-xl font-bold">SafeSpend</span>
             </div>
             <p className="text-muted-foreground text-sm mb-6 max-w-xs">
               Your personal finance companion. Track expenses, build budgets, crush debt, and grow your savings.
@@ -183,7 +183,7 @@ export const Footer = () => {
         {/* Bottom bar */}
         <div className="py-6 border-t border-border/50 flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="text-sm text-muted-foreground text-center sm:text-left">
-            <p>© {currentYear} Safe Spend. Your finances, simplified.</p>
+            <p>© {currentYear} SafeSpend. Your finances, simplified.</p>
             <p className="text-xs text-muted-foreground/70 mt-1">
               Questions? Email{" "}
               <a

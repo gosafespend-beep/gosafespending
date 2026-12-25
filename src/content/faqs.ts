@@ -19,23 +19,23 @@ export const FAQS: FaqItem[] = [
   {
     question: "Is there a mobile app?",
     answer:
-      "Yes. Safe Spend has native apps for iPhone and iPad (App Store) and for Android (Google Play), plus a web app you can use in any browser. They share one account, so your data is the same everywhere.",
+      "Yes. SafeSpend has native apps for iPhone and iPad (App Store) and for Android (Google Play), plus a web app you can use in any browser. They share one account, so your data is the same everywhere.",
     category: "features",
   },
   {
     question: "Do I need to connect my bank account?",
     answer:
-      "No, and Safe Spend never asks for your bank login. You add transactions by typing them in, scanning a receipt, or importing a statement file (CSV, Excel or PDF) that you download from your bank yourself. You decide exactly what goes in.",
+      "No, and SafeSpend never asks for your bank login. You add transactions by typing them in, scanning a receipt, or importing a statement file (CSV, Excel or PDF) that you download from your bank yourself. You decide exactly what goes in.",
     category: "security",
   },
   {
     question: "What does “Safe to Spend” mean?",
     answer:
-      "It is one number: the money you have, plus income still to arrive this month, minus bills you have not paid yet and what your savings goals need this month. Safe Spend also shows it per day until the month ends, so you can tell at a glance whether a purchase is fine.",
+      "It is one number: the money you have, plus income still to arrive this month, minus bills you have not paid yet and what your savings goals need this month. SafeSpend also shows it per day until the month ends, so you can tell at a glance whether a purchase is fine.",
     category: "features",
   },
   {
-    question: "Is Safe Spend free?",
+    question: "Is SafeSpend free?",
     answer:
       "Downloading is free and you can try it before paying. On the web app you get a 7-day free trial with no card. On iPhone and Android the 7-day free trial comes with the annual plan and is handled by the App Store or Google Play. After that it is $9.99 a month or $89.99 a year (the app shows the price in your local currency). If you don't subscribe you keep read-only access to everything you entered.",
     category: "pricing",
@@ -55,7 +55,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "How do I add transactions without a bank connection?",
     answer:
-      "Type an amount and a few words and Safe Spend suggests the category. You can also photograph a receipt, import a CSV, Excel or PDF statement, and set recurring bills and income to log themselves. Most people spend about thirty seconds a day.",
+      "Type an amount and a few words and SafeSpend suggests the category. You can also photograph a receipt, import a CSV, Excel or PDF statement, and set recurring bills and income to log themselves. Most people spend about thirty seconds a day.",
     category: "features",
   },
   {
@@ -73,7 +73,7 @@ export const FAQS: FaqItem[] = [
   {
     question: "Which countries and currencies does it support?",
     answer:
-      "Safe Spend works anywhere you can use the App Store, Google Play or a browser. Each account can have its own currency, including USD, EUR, GBP, KES, NGN and ZAR, and you can switch the display currency with automatic conversion.",
+      "SafeSpend works anywhere you can use the App Store, Google Play or a browser. Each account can have its own currency, including USD, EUR, GBP, KES, NGN and ZAR, and you can switch the display currency with automatic conversion.",
     category: "features",
   },
   {
@@ -83,7 +83,7 @@ export const FAQS: FaqItem[] = [
     category: "security",
   },
   {
-    question: "What makes Safe Spend different?",
+    question: "What makes SafeSpend different?",
     answer:
       "It starts from the number that matters, what is safe to spend today, instead of a pile of charts, and it gets there without asking for your bank login. Receipts, statements, an AI coach, debt payoff planning, goals and multi-currency are built in, on iPhone, Android and the web.",
     category: "features",

@@ -18,14 +18,14 @@ import { cn } from "@/lib/utils";
 const BADGE = {
   ios: {
     src: "/badges/app-store.svg",
-    alt: "Download Safe Spend on the App Store",
+    alt: "Download SafeSpend on the App Store",
     width: 120,
     height: 40,
     sizes: { md: "h-11", lg: "h-[52px]" },
   },
   android: {
     src: "/badges/google-play.png",
-    alt: "Get Safe Spend on Google Play",
+    alt: "Get SafeSpend on Google Play",
     width: 646,
     height: 250,
     sizes: { md: "h-[66px]", lg: "h-[78px]" },

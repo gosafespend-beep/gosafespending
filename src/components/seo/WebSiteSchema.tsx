@@ -10,12 +10,12 @@ export const WebSiteSchema = () => {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "Safe Spend",
+      "name": "SafeSpend",
       "url": SITE_URL,
       "description": "Personal finance companion for tracking expenses, building budgets, and achieving savings goals.",
       "publisher": {
         "@type": "Organization",
-        "name": "Safe Spend",
+        "name": "SafeSpend",
         "logo": {
           "@type": "ImageObject",
           "url": `${SITE_URL}/favicon.png`

@@ -25,7 +25,7 @@ export const DownloadQr = ({
         size={size}
         level="M"
         marginSize={0}
-        title="QR code to download Safe Spend"
+        title="QR code to download SafeSpend"
       />
     </div>
     <figcaption className="text-xs text-muted-foreground">{caption}</figcaption>

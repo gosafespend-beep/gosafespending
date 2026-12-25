@@ -106,8 +106,8 @@ export const Navbar = () => {
                 }}
                 className="flex items-center gap-2"
               >
-                <img src={logo} alt="Safe Spend logo" className="h-9 w-9" width={36} height={36} />
-                <span className="text-xl font-bold text-foreground">Safe Spend</span>
+                <img src={logo} alt="SafeSpend logo" className="h-9 w-9" width={36} height={36} />
+                <span className="text-xl font-bold text-foreground">SafeSpend</span>
               </a>
             </motion.div>
 

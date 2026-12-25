@@ -115,8 +115,8 @@ const EmergencyFundCalculator = () => {
         <ExploreMoreTools currentPath="/tools/emergency-fund-calculator" />
 
         <div className="text-center pt-4 border-t border-border/50">
-          <p className="text-muted-foreground text-sm mb-4">Build your emergency fund with automatic savings tracking in Safe Spend.</p>
-          <Button asChild size="lg"><CtaLink location="tool_emergency">Start Tracking with Safe Spend<ArrowRight className="ml-2 h-4 w-4" /></CtaLink></Button>
+          <p className="text-muted-foreground text-sm mb-4">Build your emergency fund with automatic savings tracking in SafeSpend.</p>
+          <Button asChild size="lg"><CtaLink location="tool_emergency">Start Tracking with SafeSpend<ArrowRight className="ml-2 h-4 w-4" /></CtaLink></Button>
         </div>
       </div>
       <FinancialDisclaimer context="These targets are estimates based on the expenses you entered" />

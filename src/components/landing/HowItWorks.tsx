@@ -29,7 +29,7 @@ const steps = [
     step: "02",
     title: "Log what you spend, in seconds",
     description:
-      "Type an amount and a word or two, snap a receipt, or import a statement. Safe Spend suggests the category, so most entries are two taps — and recurring bills log themselves.",
+      "Type an amount and a word or two, snap a receipt, or import a statement. SafeSpend suggests the category, so most entries are two taps — and recurring bills log themselves.",
     details: ["About 30 seconds a day", "Receipts and statements", "Recurring bills automated"],
   },
   {

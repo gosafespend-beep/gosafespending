@@ -28,7 +28,7 @@ const personas = [
     icon: ShieldCheck,
     title: "Privacy-Conscious Users",
     pain: "Don't want to hand over your bank login to an app?",
-    solution: "Safe Spend never asks for bank credentials. Manual entry means you stay in full control — your data is protected by Row Level Security.",
+    solution: "SafeSpend never asks for bank credentials. Manual entry means you stay in full control — your data is protected by Row Level Security.",
     keywords: "privacy first budget app no bank connection",
   },
 ];
@@ -52,7 +52,7 @@ export const UseCases = () => {
             Built for <span className="gradient-text">Real People</span>, Not Accountants
           </h2>
           <p className="text-lg text-muted-foreground">
-            Whether you're a student, freelancer, or managing a family — Safe Spend adapts to your life.
+            Whether you're a student, freelancer, or managing a family — SafeSpend adapts to your life.
           </p>
         </div>
 

@@ -11,64 +11,64 @@ interface SEOHeadProps {
 
 const BASE_URL = "https://gosafespend.com";
 const DEFAULT_IMAGE = `${BASE_URL}/og-image.png?v=3`;
-const SITE_NAME = "Safe Spend";
+const SITE_NAME = "SafeSpend";
 
 const pageMetadata: Record<string, { title: string; description: string }> = {
   "/": {
-    title: "Safe Spend - Personal Finance Tracker",
-    description: "Track your spending, budgets, and savings goals with Safe Spend. Privacy-first, AI-powered personal finance tracker. Start your free trial today.",
+    title: "SafeSpend - Personal Finance Tracker",
+    description: "Track your spending, budgets, and savings goals with SafeSpend. Privacy-first, AI-powered personal finance tracker. Start your free trial today.",
   },
   "/contact": {
-    title: "Contact Us - Safe Spend",
-    description: "Get in touch with the Safe Spend team. We'd love to hear from you about questions, feedback, or partnership opportunities.",
+    title: "Contact Us - SafeSpend",
+    description: "Get in touch with the SafeSpend team. We'd love to hear from you about questions, feedback, or partnership opportunities.",
   },
   "/about": {
-    title: "About Us - Safe Spend",
-    description: "Learn about Safe Spend's mission to make personal finance simple, private, and accessible for everyone.",
+    title: "About Us - SafeSpend",
+    description: "Learn about SafeSpend's mission to make personal finance simple, private, and accessible for everyone.",
   },
   "/ebook": {
-    title: "Free Book: Thirty Seconds a Day - Safe Spend",
+    title: "Free Book: Thirty Seconds a Day - SafeSpend",
     description: "Get the free 53-page guide to knowing where your money goes: 12 chapters, 6 worksheets and a 30-day plan. No card, no bank login — just an email.",
   },
   "/download": {
-    title: "Download Safe Spend for iPhone and Android",
-    description: "Get Safe Spend free on the App Store and Google Play. See what's safe to spend today, track expenses in seconds and plan ahead — no bank login required.",
+    title: "Download SafeSpend for iPhone and Android",
+    description: "Get SafeSpend free on the App Store and Google Play. See what's safe to spend today, track expenses in seconds and plan ahead — no bank login required.",
   },
   "/blog": {
-    title: "Blog - Safe Spend",
+    title: "Blog - SafeSpend",
     description: "Tips, guides, and insights on budgeting, saving, and managing your money. Learn smart personal finance strategies.",
   },
   "/tools/budget-calculator": {
-    title: "Free 50/30/20 Budget Calculator - Safe Spend",
+    title: "Free 50/30/20 Budget Calculator - SafeSpend",
     description: "Calculate your ideal budget breakdown with our free 50/30/20 rule calculator. Split your income into needs, wants, and savings instantly.",
   },
   "/tools/compound-interest-calculator": {
-    title: "Free Compound Interest Calculator - Safe Spend",
+    title: "Free Compound Interest Calculator - SafeSpend",
     description: "See how your savings grow over time with our free compound interest calculator. Enter your investment, contributions, and rate to project future value.",
   },
   "/tools/debt-payoff-calculator": {
-    title: "Free Debt Payoff Calculator - Snowball vs Avalanche - Safe Spend",
+    title: "Free Debt Payoff Calculator - Snowball vs Avalanche - SafeSpend",
     description: "Compare snowball and avalanche debt payoff strategies. Find the fastest, cheapest way to become debt-free with our free calculator.",
   },
   "/tools/emergency-fund-calculator": {
-    title: "Free Emergency Fund Calculator - Safe Spend",
+    title: "Free Emergency Fund Calculator - SafeSpend",
     description: "Calculate how much you need in your emergency fund. See 3, 6, and 9 month targets with progress tracking and timeline estimates.",
   },
   "/privacy-policy": {
-    title: "Privacy Policy - Safe Spend",
-    description: "Learn how Safe Spend protects your personal and financial data with industry-leading security practices.",
+    title: "Privacy Policy - SafeSpend",
+    description: "Learn how SafeSpend protects your personal and financial data with industry-leading security practices.",
   },
   "/terms-of-service": {
-    title: "Terms of Service - Safe Spend",
-    description: "Read the terms and conditions for using Safe Spend's personal finance tracking platform.",
+    title: "Terms of Service - SafeSpend",
+    description: "Read the terms and conditions for using SafeSpend's personal finance tracking platform.",
   },
   "/cookies-policy": {
-    title: "Cookies Policy - Safe Spend",
-    description: "Understand how Safe Spend uses cookies and similar technologies to improve your experience.",
+    title: "Cookies Policy - SafeSpend",
+    description: "Understand how SafeSpend uses cookies and similar technologies to improve your experience.",
   },
   "/refund-policy": {
-    title: "Refund Policy - Safe Spend",
-    description: "Understand Safe Spend's refund policy, including free trial terms, cancellation, and billing dispute procedures.",
+    title: "Refund Policy - SafeSpend",
+    description: "Understand SafeSpend's refund policy, including free trial terms, cancellation, and billing dispute procedures.",
   },
 };
 

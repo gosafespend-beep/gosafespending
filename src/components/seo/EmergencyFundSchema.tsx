@@ -18,7 +18,7 @@ export const EmergencyFundSchema = () => {
         { "@type": "HowToStep", name: "Set your monthly saving rate", text: "Enter how much you can save each month toward this goal." },
         { "@type": "HowToStep", name: "Review your targets", text: "See 3, 6, and 9 month targets with progress bars and time estimates." },
       ],
-      tool: { "@type": "HowToTool", name: "Safe Spend Emergency Fund Calculator" },
+      tool: { "@type": "HowToTool", name: "SafeSpend Emergency Fund Calculator" },
       totalTime: "PT1M",
       url: `${BASE_URL}/tools/emergency-fund-calculator`,
     };

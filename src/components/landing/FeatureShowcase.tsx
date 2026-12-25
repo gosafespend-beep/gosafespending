@@ -41,13 +41,13 @@ const FEATURES: Feature[] = [
       "Cash flow, savings rate and budget status",
     ],
     image: health,
-    alt: "Safe Spend overview screen with a Safe to Spend amount, financial health score, cash flow, savings rate and budget status",
+    alt: "SafeSpend overview screen with a Safe to Spend amount, financial health score, cash flow, savings rate and budget status",
   },
   {
     id: "capture",
     eyebrow: "Log it your way",
     title: "Type it, scan it or import it",
-    body: "Pick whichever is fastest in the moment. Safe Spend suggests the category, so most entries take two taps.",
+    body: "Pick whichever is fastest in the moment. SafeSpend suggests the category, so most entries take two taps.",
     points: [
       "Manual entry with AI category suggestions",
       "Photograph a receipt and review what it read",
@@ -60,7 +60,7 @@ const FEATURES: Feature[] = [
     id: "import",
     eyebrow: "Without a bank connection",
     title: "Bring your history in from a statement",
-    body: "Download a statement from your bank yourself, drop it in, and Safe Spend turns it into categorized transactions. You check the preview before anything is saved, and your bank never hears about it.",
+    body: "Download a statement from your bank yourself, drop it in, and SafeSpend turns it into categorized transactions. You check the preview before anything is saved, and your bank never hears about it.",
     points: [
       "PDF, CSV and Excel files",
       "Opening and closing balances are skipped, not counted",

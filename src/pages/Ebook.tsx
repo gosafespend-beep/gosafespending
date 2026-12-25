@@ -196,12 +196,12 @@ const Ebook = () => {
             <div className="rounded-xl border border-border/50 bg-card p-6 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
               <p className="text-sm text-muted-foreground max-w-md">
                 Chapter 11 is about doing this daily without it becoming a
-                chore. That's what Safe Spend is for — thirty seconds a day, no
+                chore. That's what SafeSpend is for — thirty seconds a day, no
                 bank login.
               </p>
               <Button asChild className="min-h-[44px] whitespace-nowrap">
                 <CtaLink location="hero">
-                  Try Safe Spend free
+                  Try SafeSpend free
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
                 </CtaLink>
               </Button>

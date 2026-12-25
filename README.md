@@ -1,4 +1,4 @@
-# Safe Spend — marketing site
+# SafeSpend — marketing site
 
 The landing page, blog and free calculators for [gosafespend.com](https://gosafespend.com).
 The product itself lives in a separate codebase at `app.gosafespend.com`.
