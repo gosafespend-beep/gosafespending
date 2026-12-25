@@ -78,7 +78,7 @@ export const SecuritySection = () => {
             <span className="gradient-text">Safe With Us</span>
           </h2>
           <p className="text-lg text-muted-foreground">
-            We built Safe Spend with privacy-first principles. No bank connections, no data selling, no compromises.
+            We built SafeSpend with privacy-first principles. No bank connections, no data selling, no compromises.
           </p>
         </div>
 

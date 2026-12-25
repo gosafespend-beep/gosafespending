@@ -137,7 +137,7 @@ export const Pricing = () => {
 
           <div className="mb-6 text-center pt-2">
             <h3 className="text-xl font-semibold text-foreground mb-2">
-              Safe Spend
+              SafeSpend
             </h3>
             <div className="flex items-baseline justify-center gap-1">
               <span

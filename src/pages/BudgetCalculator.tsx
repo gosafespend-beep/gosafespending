@@ -107,7 +107,7 @@ const BudgetCalculator = () => {
           </p>
           <Button asChild size="lg">
             <CtaLink location="tool_budget">
-              Start Tracking with Safe Spend
+              Start Tracking with SafeSpend
               <ArrowRight className="ml-2 h-4 w-4" />
             </CtaLink>
           </Button>

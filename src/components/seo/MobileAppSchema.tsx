@@ -27,10 +27,10 @@ export const MobileAppSchema = () => {
       "@type": "MobileApplication",
       applicationCategory: "FinanceApplication",
       description:
-        "Safe Spend shows what's safe to spend today after bills and goals. Track expenses, scan receipts, import statements and plan ahead without sharing your bank login.",
+        "SafeSpend shows what's safe to spend today after bills and goals. Track expenses, scan receipts, import statements and plan ahead without sharing your bank login.",
       url: `${SITE_URL}/download`,
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      publisher: { "@type": "Organization", name: "Safe Spend", url: SITE_URL },
+      publisher: { "@type": "Organization", name: "SafeSpend", url: SITE_URL },
     };
 
     const schema = {
@@ -38,7 +38,7 @@ export const MobileAppSchema = () => {
       "@graph": [
         {
           ...common,
-          name: "Safe Spend: Budget Tracker",
+          name: "SafeSpend: Budget Tracker",
           operatingSystem: "iOS",
           downloadUrl: IOS_STORE_URL,
         },

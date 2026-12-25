@@ -214,8 +214,8 @@ const DebtPayoffCalculator = () => {
         <ExploreMoreTools currentPath="/tools/debt-payoff-calculator" />
 
         <div className="text-center pt-4 border-t border-border/50">
-          <p className="text-muted-foreground text-sm mb-4">Track every payment and watch your debt shrink with Safe Spend.</p>
-          <Button asChild size="lg"><CtaLink location="tool_debt">Start Tracking with Safe Spend<ArrowRight className="ml-2 h-4 w-4" /></CtaLink></Button>
+          <p className="text-muted-foreground text-sm mb-4">Track every payment and watch your debt shrink with SafeSpend.</p>
+          <Button asChild size="lg"><CtaLink location="tool_debt">Start Tracking with SafeSpend<ArrowRight className="ml-2 h-4 w-4" /></CtaLink></Button>
         </div>
       </div>
       <FinancialDisclaimer context="These payoff dates assume you keep paying the same amount and add no new debt" />

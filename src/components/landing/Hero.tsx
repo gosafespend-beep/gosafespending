@@ -68,7 +68,7 @@ export const Hero = () => {
           </h1>
 
           <p className="text-lg sm:text-xl text-muted-foreground mb-8">
-            Safe Spend shows one number: what is <strong className="text-foreground">safe to spend</strong>{" "}
+            SafeSpend shows one number: what is <strong className="text-foreground">safe to spend</strong>{" "}
             after your bills, goals and what's still coming in. Log expenses in
             seconds, scan receipts, or import a statement — no bank connection,
             no credentials shared, nothing sold.
@@ -119,7 +119,7 @@ export const Hero = () => {
           <div className="absolute inset-0 -z-10 bg-primary/15 blur-3xl rounded-full" aria-hidden="true" />
           <img
             src={phone}
-            alt="The Safe Spend app on a phone, showing a Safe to Spend balance, a financial health score and recent transactions"
+            alt="The SafeSpend app on a phone, showing a Safe to Spend balance, a financial health score and recent transactions"
             width={600}
             height={1300}
             className="w-60 sm:w-72 lg:w-80 h-auto rounded-[2rem] shadow-2xl shadow-primary/25 ring-1 ring-white/10"

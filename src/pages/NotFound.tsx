@@ -10,15 +10,15 @@ const NotFound = () => {
       {/* noIndex handled by SEOHead rather than a hand-rolled effect. The edge
           also returns a real 404 status now, so this is belt and braces. */}
       <SEOHead
-        title="Page not found - Safe Spend"
+        title="Page not found - SafeSpend"
         description="The page you're looking for doesn't exist or has been moved."
         noIndex
       />
       <div className="text-center">
         {/* Logo */}
         <div className="flex items-center justify-center gap-2 mb-8">
-          <img src={logo} alt="Safe Spend logo" className="h-12 w-12" width={48} height={48} />
-          <span className="text-2xl font-bold text-foreground">Safe Spend</span>
+          <img src={logo} alt="SafeSpend logo" className="h-12 w-12" width={48} height={48} />
+          <span className="text-2xl font-bold text-foreground">SafeSpend</span>
         </div>
         
         {/* 404 */}

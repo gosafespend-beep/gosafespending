@@ -1,4 +1,4 @@
-# Safe Spend - Robots.txt
+# SafeSpend - Robots.txt
 # https://gosafespend.com
 
 User-agent: Googlebot

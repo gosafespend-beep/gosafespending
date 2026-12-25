@@ -96,8 +96,8 @@ const Contact = () => {
       <header className="sticky top-0 z-50 bg-background/95 backdrop-blur-md border-b border-border/50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2">
-            <img src={logo} alt="Safe Spend logo" className="h-8 w-8" width={32} height={32} />
-            <span className="text-lg font-bold text-foreground">Safe Spend</span>
+            <img src={logo} alt="SafeSpend logo" className="h-8 w-8" width={32} height={32} />
+            <span className="text-lg font-bold text-foreground">SafeSpend</span>
           </Link>
           <Link
             to="/"
@@ -232,7 +232,7 @@ const Contact = () => {
             </Link>
           </div>
           <p className="text-center text-sm text-muted-foreground mt-4">
-            © {new Date().getFullYear()} Safe Spend. Your finances, simplified.
+            © {new Date().getFullYear()} SafeSpend. Your finances, simplified.
           </p>
         </div>
       </footer>

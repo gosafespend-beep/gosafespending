@@ -71,7 +71,7 @@ export const FAQ = () => {
             Frequently Asked Questions
           </h2>
           <p className="text-muted-foreground">
-            Everything you need to know about Safe Spend.
+            Everything you need to know about SafeSpend.
           </p>
         </div>
 

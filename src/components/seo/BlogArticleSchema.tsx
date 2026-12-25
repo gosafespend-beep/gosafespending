@@ -37,7 +37,7 @@ export const BlogArticleSchema = ({
       },
       publisher: {
         "@type": "Organization",
-        name: "Safe Spend",
+        name: "SafeSpend",
         logo: {
           "@type": "ImageObject",
           url: `${BASE_URL}/favicon.png`,

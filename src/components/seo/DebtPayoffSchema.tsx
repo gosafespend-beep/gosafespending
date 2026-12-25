@@ -17,7 +17,7 @@ export const DebtPayoffSchema = () => {
         { "@type": "HowToStep", name: "Add extra payments", text: "Enter any additional monthly amount you can put toward debt." },
         { "@type": "HowToStep", name: "Compare strategies", text: "See how avalanche (highest rate) and snowball (smallest balance) methods differ in time and cost." },
       ],
-      tool: { "@type": "HowToTool", name: "Safe Spend Debt Payoff Calculator" },
+      tool: { "@type": "HowToTool", name: "SafeSpend Debt Payoff Calculator" },
       totalTime: "PT2M",
       url: `${BASE_URL}/tools/debt-payoff-calculator`,
     };

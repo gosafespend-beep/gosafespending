@@ -56,7 +56,7 @@ const Download = () => {
           <div>
             <p className="text-sm font-medium text-primary mb-3">Free to download</p>
             <h1 className="text-4xl sm:text-5xl font-bold text-foreground leading-tight mb-5">
-              Get Safe Spend on your phone
+              Get SafeSpend on your phone
             </h1>
             <p className="text-lg text-muted-foreground mb-8 max-w-lg">
               See what's safe to spend today, track expenses in seconds and plan
@@ -76,7 +76,7 @@ const Download = () => {
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
               <Button asChild variant="outline">
                 <CtaLink location="download_page">
-                  Use Safe Spend on the web
+                  Use SafeSpend on the web
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
                 </CtaLink>
               </Button>
@@ -95,8 +95,8 @@ const Download = () => {
             </div>
             <noscript>
               <p className="mt-4 text-sm text-muted-foreground">
-                iPhone: apps.apple.com/app/id6796527654 · Android: search "Safe
-                Spend" on Google Play.
+                iPhone: apps.apple.com/app/id6796527654 · Android: search
+                "SafeSpend" on Google Play.
               </p>
             </noscript>
           </div>
@@ -105,7 +105,7 @@ const Download = () => {
             <div className="absolute inset-0 -z-10 bg-primary/10 blur-3xl rounded-full" />
             <img
               src={hero}
-              alt="The Safe Spend app showing a Safe to Spend balance, financial health score and recent transactions"
+              alt="The SafeSpend app showing a Safe to Spend balance, financial health score and recent transactions"
               width={600}
               height={1300}
               className="w-64 sm:w-72 h-auto rounded-3xl shadow-2xl shadow-primary/20"

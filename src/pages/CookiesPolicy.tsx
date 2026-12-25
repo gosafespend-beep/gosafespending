@@ -11,14 +11,14 @@ const CookiesPolicy = () => {
           information to website owners.
         </p>
         <p>
-          Cookies help us remember your preferences, understand how you use Safe Spend, and improve
+          Cookies help us remember your preferences, understand how you use SafeSpend, and improve
           your overall experience.
         </p>
       </section>
 
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">How We Use Cookies</h2>
-        <p className="mb-4">Safe Spend uses the following types of cookies:</p>
+        <p className="mb-4">SafeSpend uses the following types of cookies:</p>
 
         <h3 className="text-lg font-medium mb-2">Essential Cookies</h3>
         <p className="mb-4">
@@ -113,12 +113,12 @@ const CookiesPolicy = () => {
 
         <h3 className="text-lg font-medium mb-2">In-App Settings</h3>
         <p className="mb-4">
-          Safe Spend provides cookie preference controls within the application settings where you can
+          SafeSpend provides cookie preference controls within the application settings where you can
           opt out of non-essential cookies while still using the service.
         </p>
 
         <p className="mb-4">
-          <strong>Note:</strong> Blocking essential cookies may prevent Safe Spend from functioning
+          <strong>Note:</strong> Blocking essential cookies may prevent SafeSpend from functioning
           properly. You may not be able to log in or access certain features.
         </p>
       </section>

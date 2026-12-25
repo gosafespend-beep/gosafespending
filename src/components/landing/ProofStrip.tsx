@@ -32,7 +32,7 @@ const items = [
 
 export const ProofStrip = () => (
   <section
-    aria-label="Why people trust Safe Spend"
+    aria-label="Why people trust SafeSpend"
     className="py-10 px-4 sm:px-6 lg:px-8 border-y border-border/40 bg-card/30"
   >
     <ul className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8 list-none p-0">

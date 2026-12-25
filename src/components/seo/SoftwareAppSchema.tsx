@@ -16,7 +16,7 @@ export const SoftwareAppSchema = () => {
     const schema = {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "Safe Spend",
+      name: "SafeSpend",
       applicationCategory: "FinanceApplication",
       operatingSystem: "Web, iOS, Android",
       description:

@@ -17,8 +17,21 @@ const resend = new Resend(Deno.env.get("RESEND_API_KEY"));
  * worse failure here -- a missed one is silent, a repeated one looks broken --
  * so the schedule moves first and a send error is only logged.
  */
-const handler = async (_req: Request): Promise<Response> => {
+const handler = async (req: Request): Promise<Response> => {
   const db = serviceClient();
+
+  // Each call sends mail, so only our own schedule may make one. The database
+  // compares the secret and answers yes or no.
+  const candidate = req.headers.get("x-cron-secret") ?? "";
+  const { data: ours, error: secretError } = candidate
+    ? await db.rpc("monitor_secret_matches", { candidate })
+    : { data: false, error: null };
+  if (secretError || ours !== true) {
+    return new Response(JSON.stringify({ error: "Unauthorized" }), {
+      status: 401,
+      headers: { "Content-Type": "application/json" },
+    });
+  }
 
   const { data: due, error } = await db
     .from("ebook_leads")

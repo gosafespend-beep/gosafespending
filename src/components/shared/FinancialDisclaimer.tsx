@@ -21,7 +21,7 @@ export const FinancialDisclaimer = ({ context }: { context?: string }) => (
       {context ?? "These figures are estimates based on the values you entered"}{" "}
       and assume those values stay constant. They ignore tax, fees, inflation
       and changes in rates or income, so real results will differ. This is not
-      financial advice — Safe Spend is a tracking tool, not a licensed adviser.
+      financial advice — SafeSpend is a tracking tool, not a licensed adviser.
       For decisions that matter, speak to a qualified professional.
     </p>
   </aside>

@@ -16,7 +16,7 @@ interface Row {
  * against that company's current product, and a table with one stale cell
  * discredits the rows that are true. These are the properties that follow
  * from how each kind of tool works, and the table is allowed to lose: bank
- * apps do import transactions automatically, and Safe Spend does not.
+ * apps do import transactions automatically, and SafeSpend does not.
  */
 const ROWS: Row[] = [
   { feature: "Works without your bank login", safeSpend: "yes", spreadsheet: "yes", bankApps: "no" },
@@ -46,13 +46,13 @@ export const Comparison = () => (
     <div className="max-w-4xl mx-auto">
       <div className="text-center max-w-2xl mx-auto mb-12">
         <span className="inline-block px-4 py-1.5 mb-4 text-sm font-medium text-primary bg-primary/10 rounded-full">
-          Why Safe Spend?
+          Why SafeSpend?
         </span>
         <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
           Three ways to track money, <span className="gradient-text">compared fairly</span>
         </h2>
         <p className="text-lg text-muted-foreground">
-          Bank-connected apps are the fastest to set up. Safe Spend is for
+          Bank-connected apps are the fastest to set up. SafeSpend is for
           people who would rather type less than trust a connection.
         </p>
       </div>
@@ -63,7 +63,7 @@ export const Comparison = () => (
       <div className="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0">
         <table className="w-full min-w-[520px] sm:min-w-0 text-left border border-border/50 rounded-xl overflow-hidden bg-background">
           <caption className="sr-only">
-            Comparison of Safe Spend, spreadsheets and bank-connected budgeting apps
+            Comparison of SafeSpend, spreadsheets and bank-connected budgeting apps
           </caption>
           <thead className="bg-card">
             <tr>
@@ -71,7 +71,7 @@ export const Comparison = () => (
                 Feature
               </th>
               <th scope="col" className="p-4 text-sm font-bold text-primary text-center bg-primary/5">
-                Safe Spend
+                SafeSpend
               </th>
               <th scope="col" className="p-4 text-sm font-medium text-muted-foreground text-center">
                 Spreadsheet

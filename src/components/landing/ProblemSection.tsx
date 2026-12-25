@@ -84,7 +84,7 @@ export const ProblemSection = () => {
         </div>
 
         <p className="text-center text-lg text-foreground font-medium mt-12 max-w-2xl mx-auto">
-          Safe Spend never asks. You log what you spend, and your bank stays
+          SafeSpend never asks. You log what you spend, and your bank stays
           between you and your bank.
         </p>
       </div>

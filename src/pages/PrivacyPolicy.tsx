@@ -6,12 +6,12 @@ const PrivacyPolicy = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Introduction</h2>
         <p className="mb-4">
-          At Safe Spend, we take your privacy seriously. This Privacy Policy explains how we collect,
+          At SafeSpend, we take your privacy seriously. This Privacy Policy explains how we collect,
           use, disclose, and safeguard your information when you use our personal finance application
           and related services.
         </p>
         <p>
-          Please read this privacy policy carefully. By using Safe Spend, you consent to the practices
+          Please read this privacy policy carefully. By using SafeSpend, you consent to the practices
           described in this policy.
         </p>
       </section>
@@ -42,7 +42,7 @@ const PrivacyPolicy = () => {
           <li>Budget categories</li>
         </ul>
         <p className="mb-4">
-          <strong>Important:</strong> Safe Spend is a manual-entry app. You control what data you add, and we never access your bank accounts directly.
+          <strong>Important:</strong> SafeSpend is a manual-entry app. You control what data you add, and we never access your bank accounts directly.
         </p>
 
         <h3 className="text-lg font-medium mb-2">Usage Data</h3>
@@ -117,7 +117,7 @@ const PrivacyPolicy = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Children's Privacy</h2>
         <p>
-          Safe Spend is not intended for users under 18 years of age. We do not knowingly collect
+          SafeSpend is not intended for users under 18 years of age. We do not knowingly collect
           personal information from children. If you believe we have collected information from a
           minor, please contact us immediately.
         </p>
@@ -135,7 +135,7 @@ const PrivacyPolicy = () => {
       <section className="mb-8">
         <h2 className="text-xl font-semibold mb-4">Related Policies</h2>
         <p>
-          Please also review our <a href="/cookies-policy" className="text-primary hover:underline">Cookies Policy</a> to understand how we use cookies and similar technologies, and our <a href="/terms-of-service" className="text-primary hover:underline">Terms of Service</a> for the full terms governing your use of Safe Spend.
+          Please also review our <a href="/cookies-policy" className="text-primary hover:underline">Cookies Policy</a> to understand how we use cookies and similar technologies, and our <a href="/terms-of-service" className="text-primary hover:underline">Terms of Service</a> for the full terms governing your use of SafeSpend.
         </p>
       </section>
 
